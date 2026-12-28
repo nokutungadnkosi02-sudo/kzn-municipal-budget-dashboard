@@ -1,0 +1,224 @@
+﻿amount_type.label,amount_type.code,financial_period.period,period_length.length,financial_year_end.year,item.composition,item.return_form_structure,item.position_in_return_form,item.label,item.code,demarcation.label,demarcation.code,amount.sum
+Original Budget,ORGB,2025,year,2025,,line_item,2,Service charges - Electricity,300,eThekwini,ETH,19640027570
+Original Budget,ORGB,2025,year,2025,,line_item,3,Service charges - Water,400,eThekwini,ETH,7803002250
+Original Budget,ORGB,2025,year,2025,,line_item,4,Service charges - Waste Water Management,500,eThekwini,ETH,1756874240
+Original Budget,ORGB,2025,year,2025,,line_item,5,Service charges - Waste Management,600,eThekwini,ETH,1062829090
+Original Budget,ORGB,2025,year,2025,,line_item,6,Sale of Goods and Rendering of Services,700,eThekwini,ETH,370154180
+Original Budget,ORGB,2025,year,2025,,line_item,7,Agency services,800,eThekwini,ETH,33681120
+Original Budget,ORGB,2025,year,2025,,line_item,8,Interest - Deemed Interest,900,eThekwini,ETH,1080000
+Original Budget,ORGB,2025,year,2025,,line_item,9,Interest earned from Receivables,1000,eThekwini,ETH,765552130
+Original Budget,ORGB,2025,year,2025,,line_item,10,Interest earned from Current and Non Current Assets,1100,eThekwini,ETH,823283240
+Original Budget,ORGB,2025,year,2025,,line_item,12,Rent on Land,1300,eThekwini,ETH,600000
+Original Budget,ORGB,2025,year,2025,,line_item,13,Rental from Fixed Assets,1400,eThekwini,ETH,1107521300
+Original Budget,ORGB,2025,year,2025,,line_item,14,Licence or permits,1500,eThekwini,ETH,8133480
+Original Budget,ORGB,2025,year,2025,,line_item,18,Operational Revenue,1600,eThekwini,ETH,234308310
+Original Budget,ORGB,2025,year,2025,,line_item,20,Property rates,1800,eThekwini,ETH,11820097040
+Original Budget,ORGB,2025,year,2025,,line_item,21,Surcharges and Taxes,1900,eThekwini,ETH,451583440
+Original Budget,ORGB,2025,year,2025,,line_item,22,"Fines, penalties and forfeits",2000,eThekwini,ETH,11919960
+Original Budget,ORGB,2025,year,2025,,line_item,23,Licences or permits,2100,eThekwini,ETH,47599580
+Original Budget,ORGB,2025,year,2025,,line_item,24,Transfer and subsidies - Operational,2200,eThekwini,ETH,5835342490
+Original Budget,ORGB,2025,year,2025,,line_item,25,Interest Receivables,2300,eThekwini,ETH,465000000
+Original Budget,ORGB,2025,year,2025,,line_item,26,Fuel Levy,2400,eThekwini,ETH,3742866000
+Original Budget,ORGB,2025,year,2025,,line_item,28,Gains on Disposal of Fixed and Intangible Assets,2600,eThekwini,ETH,11000000
+Original Budget,ORGB,2025,year,2025,,line_item,29,Other Gains,2700,eThekwini,ETH,68427890
+Original Budget,ORGB,2025,year,2025,,line_item,33,Employee related costs,3100,eThekwini,ETH,14274798540
+Original Budget,ORGB,2025,year,2025,,line_item,34,Remuneration of councillors,3200,eThekwini,ETH,152543140
+Original Budget,ORGB,2025,year,2025,,line_item,35,Bulk purchases - electricity,3300,eThekwini,ETH,16583698410
+Original Budget,ORGB,2025,year,2025,,line_item,36,Inventory consumed,3400,eThekwini,ETH,4881452300
+Original Budget,ORGB,2025,year,2025,,line_item,37,Debt impairment,3500,eThekwini,ETH,3008981660
+Original Budget,ORGB,2025,year,2025,,line_item,38,"Depreciation, Amortisation and Impairment",3600,eThekwini,ETH,3112950430
+Original Budget,ORGB,2025,year,2025,,line_item,39,"Interest, Dividends and Rent on Land",3700,eThekwini,ETH,1138363080
+Original Budget,ORGB,2025,year,2025,,line_item,40,Contracted services,3800,eThekwini,ETH,6963782240
+Original Budget,ORGB,2025,year,2025,,line_item,41,Transfers and subsidies,3900,eThekwini,ETH,775687230
+Original Budget,ORGB,2025,year,2025,,line_item,43,Operational Cost and Other Cost,4100,eThekwini,ETH,3054693160
+Original Budget,ORGB,2025,year,2025,,line_item,44,Disposal of Fixed and Intangible Assets,4200,eThekwini,ETH,441000
+Original Budget,ORGB,2025,year,2025,,line_item,45,Other Losses,4300,eThekwini,ETH,1693352730
+Original Budget,ORGB,2025,year,2025,,line_item,48,Transfers and subsidies - capital (monetary allocations),4600,eThekwini,ETH,3458900960
+Original Budget,ORGB,2025,year,2025,,line_item,51,Income Tax,4900,eThekwini,ETH,-6427690
+Original Budget,ORGB,2025,year,2025,,line_item,57,Intercompany/Parent subsidiary transactions,5500,eThekwini,ETH,245890050
+Original Budget,ORGB,2025,year,2025,,line_item,5,Service charges - Waste Management,600,Umdoni,KZN212,13832588
+Original Budget,ORGB,2025,year,2025,,line_item,6,Sale of Goods and Rendering of Services,700,Umdoni,KZN212,13097675
+Original Budget,ORGB,2025,year,2025,,line_item,7,Agency services,800,Umdoni,KZN212,2487276
+Original Budget,ORGB,2025,year,2025,,line_item,9,Interest earned from Receivables,1000,Umdoni,KZN212,229009
+Original Budget,ORGB,2025,year,2025,,line_item,10,Interest earned from Current and Non Current Assets,1100,Umdoni,KZN212,12500000
+Original Budget,ORGB,2025,year,2025,,line_item,13,Rental from Fixed Assets,1400,Umdoni,KZN212,7503932
+Original Budget,ORGB,2025,year,2025,,line_item,14,Licence or permits,1500,Umdoni,KZN212,1575
+Original Budget,ORGB,2025,year,2025,,line_item,18,Operational Revenue,1600,Umdoni,KZN212,382373
+Original Budget,ORGB,2025,year,2025,,line_item,20,Property rates,1800,Umdoni,KZN212,130005379
+Original Budget,ORGB,2025,year,2025,,line_item,22,"Fines, penalties and forfeits",2000,Umdoni,KZN212,1663382
+Original Budget,ORGB,2025,year,2025,,line_item,23,Licences or permits,2100,Umdoni,KZN212,6473105
+Original Budget,ORGB,2025,year,2025,,line_item,24,Transfer and subsidies - Operational,2200,Umdoni,KZN212,203784500
+Original Budget,ORGB,2025,year,2025,,line_item,25,Interest Receivables,2300,Umdoni,KZN212,11210368
+Original Budget,ORGB,2025,year,2025,,line_item,33,Employee related costs,3100,Umdoni,KZN212,180736499
+Original Budget,ORGB,2025,year,2025,,line_item,34,Remuneration of councillors,3200,Umdoni,KZN212,17631431
+Original Budget,ORGB,2025,year,2025,,line_item,36,Inventory consumed,3400,Umdoni,KZN212,12075887
+Original Budget,ORGB,2025,year,2025,,line_item,37,Debt impairment,3500,Umdoni,KZN212,7000000
+Original Budget,ORGB,2025,year,2025,,line_item,38,"Depreciation, Amortisation and Impairment",3600,Umdoni,KZN212,40873261
+Original Budget,ORGB,2025,year,2025,,line_item,39,"Interest, Dividends and Rent on Land",3700,Umdoni,KZN212,2217
+Original Budget,ORGB,2025,year,2025,,line_item,40,Contracted services,3800,Umdoni,KZN212,124356174
+Original Budget,ORGB,2025,year,2025,,line_item,41,Transfers and subsidies,3900,Umdoni,KZN212,3505102
+Original Budget,ORGB,2025,year,2025,,line_item,43,Operational Cost and Other Cost,4100,Umdoni,KZN212,66534639
+Original Budget,ORGB,2025,year,2025,,line_item,48,Transfers and subsidies - capital (monetary allocations),4600,Umdoni,KZN212,40602550
+Original Budget,ORGB,2025,year,2025,,line_item,2,Service charges - Electricity,300,Ray Nkonyeni,KZN216,207221599
+Original Budget,ORGB,2025,year,2025,,line_item,5,Service charges - Waste Management,600,Ray Nkonyeni,KZN216,71334572
+Original Budget,ORGB,2025,year,2025,,line_item,6,Sale of Goods and Rendering of Services,700,Ray Nkonyeni,KZN216,22614898
+Original Budget,ORGB,2025,year,2025,,line_item,7,Agency services,800,Ray Nkonyeni,KZN216,6891537
+Original Budget,ORGB,2025,year,2025,,line_item,9,Interest earned from Receivables,1000,Ray Nkonyeni,KZN216,8201719
+Original Budget,ORGB,2025,year,2025,,line_item,10,Interest earned from Current and Non Current Assets,1100,Ray Nkonyeni,KZN216,11915841
+Original Budget,ORGB,2025,year,2025,,line_item,13,Rental from Fixed Assets,1400,Ray Nkonyeni,KZN216,5202826
+Original Budget,ORGB,2025,year,2025,,line_item,14,Licence or permits,1500,Ray Nkonyeni,KZN216,736947
+Original Budget,ORGB,2025,year,2025,,line_item,18,Operational Revenue,1600,Ray Nkonyeni,KZN216,1090616
+Original Budget,ORGB,2025,year,2025,,line_item,20,Property rates,1800,Ray Nkonyeni,KZN216,532892555
+Original Budget,ORGB,2025,year,2025,,line_item,22,"Fines, penalties and forfeits",2000,Ray Nkonyeni,KZN216,32811831
+Original Budget,ORGB,2025,year,2025,,line_item,23,Licences or permits,2100,Ray Nkonyeni,KZN216,11956094
+Original Budget,ORGB,2025,year,2025,,line_item,24,Transfer and subsidies - Operational,2200,Ray Nkonyeni,KZN216,324656000
+Original Budget,ORGB,2025,year,2025,,line_item,25,Interest Receivables,2300,Ray Nkonyeni,KZN216,32614836
+Original Budget,ORGB,2025,year,2025,,line_item,33,Employee related costs,3100,Ray Nkonyeni,KZN216,497297268
+Original Budget,ORGB,2025,year,2025,,line_item,34,Remuneration of councillors,3200,Ray Nkonyeni,KZN216,34185336
+Original Budget,ORGB,2025,year,2025,,line_item,35,Bulk purchases - electricity,3300,Ray Nkonyeni,KZN216,153549948
+Original Budget,ORGB,2025,year,2025,,line_item,36,Inventory consumed,3400,Ray Nkonyeni,KZN216,12981724
+Original Budget,ORGB,2025,year,2025,,line_item,37,Debt impairment,3500,Ray Nkonyeni,KZN216,11289541
+Original Budget,ORGB,2025,year,2025,,line_item,38,"Depreciation, Amortisation and Impairment",3600,Ray Nkonyeni,KZN216,107839486
+Original Budget,ORGB,2025,year,2025,,line_item,39,"Interest, Dividends and Rent on Land",3700,Ray Nkonyeni,KZN216,11817944
+Original Budget,ORGB,2025,year,2025,,line_item,40,Contracted services,3800,Ray Nkonyeni,KZN216,227033136
+Original Budget,ORGB,2025,year,2025,,line_item,41,Transfers and subsidies,3900,Ray Nkonyeni,KZN216,17132748
+Original Budget,ORGB,2025,year,2025,,line_item,42,Irrecoverable debts written off,4000,Ray Nkonyeni,KZN216,5000000
+Original Budget,ORGB,2025,year,2025,,line_item,43,Operational Cost and Other Cost,4100,Ray Nkonyeni,KZN216,171571012
+Original Budget,ORGB,2025,year,2025,,line_item,48,Transfers and subsidies - capital (monetary allocations),4600,Ray Nkonyeni,KZN216,132163000
+Original Budget,ORGB,2025,year,2025,,line_item,2,Service charges - Electricity,300,Msunduzi,KZN225,4297825063
+Original Budget,ORGB,2025,year,2025,,line_item,3,Service charges - Water,400,Msunduzi,KZN225,1009760082
+Original Budget,ORGB,2025,year,2025,,line_item,4,Service charges - Waste Water Management,500,Msunduzi,KZN225,220724861
+Original Budget,ORGB,2025,year,2025,,line_item,5,Service charges - Waste Management,600,Msunduzi,KZN225,155390777
+Original Budget,ORGB,2025,year,2025,,line_item,6,Sale of Goods and Rendering of Services,700,Msunduzi,KZN225,42042838
+Original Budget,ORGB,2025,year,2025,,line_item,7,Agency services,800,Msunduzi,KZN225,764826
+Original Budget,ORGB,2025,year,2025,,line_item,9,Interest earned from Receivables,1000,Msunduzi,KZN225,230681790
+Original Budget,ORGB,2025,year,2025,,line_item,10,Interest earned from Current and Non Current Assets,1100,Msunduzi,KZN225,19135147
+Original Budget,ORGB,2025,year,2025,,line_item,13,Rental from Fixed Assets,1400,Msunduzi,KZN225,113961631
+Original Budget,ORGB,2025,year,2025,,line_item,14,Licence or permits,1500,Msunduzi,KZN225,2546799
+Original Budget,ORGB,2025,year,2025,,line_item,18,Operational Revenue,1600,Msunduzi,KZN225,204124220
+Original Budget,ORGB,2025,year,2025,,line_item,20,Property rates,1800,Msunduzi,KZN225,1649352521
+Original Budget,ORGB,2025,year,2025,,line_item,22,"Fines, penalties and forfeits",2000,Msunduzi,KZN225,11687218
+Original Budget,ORGB,2025,year,2025,,line_item,24,Transfer and subsidies - Operational,2200,Msunduzi,KZN225,946343150
+Original Budget,ORGB,2025,year,2025,,line_item,25,Interest Receivables,2300,Msunduzi,KZN225,59562303
+Original Budget,ORGB,2025,year,2025,,line_item,33,Employee related costs,3100,Msunduzi,KZN225,1847016889
+Original Budget,ORGB,2025,year,2025,,line_item,34,Remuneration of councillors,3200,Msunduzi,KZN225,66461928
+Original Budget,ORGB,2025,year,2025,,line_item,35,Bulk purchases - electricity,3300,Msunduzi,KZN225,3145118900
+Original Budget,ORGB,2025,year,2025,,line_item,36,Inventory consumed,3400,Msunduzi,KZN225,993409215
+Original Budget,ORGB,2025,year,2025,,line_item,37,Debt impairment,3500,Msunduzi,KZN225,636000000
+Original Budget,ORGB,2025,year,2025,,line_item,38,"Depreciation, Amortisation and Impairment",3600,Msunduzi,KZN225,362178745
+Original Budget,ORGB,2025,year,2025,,line_item,39,"Interest, Dividends and Rent on Land",3700,Msunduzi,KZN225,42824930
+Original Budget,ORGB,2025,year,2025,,line_item,40,Contracted services,3800,Msunduzi,KZN225,1023282031
+Original Budget,ORGB,2025,year,2025,,line_item,41,Transfers and subsidies,3900,Msunduzi,KZN225,69670132
+Original Budget,ORGB,2025,year,2025,,line_item,43,Operational Cost and Other Cost,4100,Msunduzi,KZN225,194308180
+Original Budget,ORGB,2025,year,2025,,line_item,48,Transfers and subsidies - capital (monetary allocations),4600,Msunduzi,KZN225,456974891
+Original Budget,ORGB,2025,year,2025,,line_item,2,Service charges - Electricity,300,Alfred Duma,KZN238,598490964
+Original Budget,ORGB,2025,year,2025,,line_item,5,Service charges - Waste Management,600,Alfred Duma,KZN238,39664008
+Original Budget,ORGB,2025,year,2025,,line_item,6,Sale of Goods and Rendering of Services,700,Alfred Duma,KZN238,15436428
+Original Budget,ORGB,2025,year,2025,,line_item,7,Agency services,800,Alfred Duma,KZN238,3936348
+Original Budget,ORGB,2025,year,2025,,line_item,9,Interest earned from Receivables,1000,Alfred Duma,KZN238,12969504
+Original Budget,ORGB,2025,year,2025,,line_item,10,Interest earned from Current and Non Current Assets,1100,Alfred Duma,KZN238,39990960
+Original Budget,ORGB,2025,year,2025,,line_item,13,Rental from Fixed Assets,1400,Alfred Duma,KZN238,3114204
+Original Budget,ORGB,2025,year,2025,,line_item,14,Licence or permits,1500,Alfred Duma,KZN238,3900012
+Original Budget,ORGB,2025,year,2025,,line_item,18,Operational Revenue,1600,Alfred Duma,KZN238,3762264
+Original Budget,ORGB,2025,year,2025,,line_item,20,Property rates,1800,Alfred Duma,KZN238,325891788
+Original Budget,ORGB,2025,year,2025,,line_item,22,"Fines, penalties and forfeits",2000,Alfred Duma,KZN238,61545564
+Original Budget,ORGB,2025,year,2025,,line_item,24,Transfer and subsidies - Operational,2200,Alfred Duma,KZN238,348066760
+Original Budget,ORGB,2025,year,2025,,line_item,27,Operational Revenue,2500,Alfred Duma,KZN238,3636312
+Original Budget,ORGB,2025,year,2025,,line_item,29,Other Gains,2700,Alfred Duma,KZN238,8435856
+Original Budget,ORGB,2025,year,2025,,line_item,33,Employee related costs,3100,Alfred Duma,KZN238,445222732
+Original Budget,ORGB,2025,year,2025,,line_item,34,Remuneration of councillors,3200,Alfred Duma,KZN238,34564308
+Original Budget,ORGB,2025,year,2025,,line_item,35,Bulk purchases - electricity,3300,Alfred Duma,KZN238,489748668
+Original Budget,ORGB,2025,year,2025,,line_item,36,Inventory consumed,3400,Alfred Duma,KZN238,37301400
+Original Budget,ORGB,2025,year,2025,,line_item,37,Debt impairment,3500,Alfred Duma,KZN238,100898328
+Original Budget,ORGB,2025,year,2025,,line_item,38,"Depreciation, Amortisation and Impairment",3600,Alfred Duma,KZN238,97957788
+Original Budget,ORGB,2025,year,2025,,line_item,39,"Interest, Dividends and Rent on Land",3700,Alfred Duma,KZN238,13254672
+Original Budget,ORGB,2025,year,2025,,line_item,40,Contracted services,3800,Alfred Duma,KZN238,79103537
+Original Budget,ORGB,2025,year,2025,,line_item,41,Transfers and subsidies,3900,Alfred Duma,KZN238,4338612
+Original Budget,ORGB,2025,year,2025,,line_item,42,Irrecoverable debts written off,4000,Alfred Duma,KZN238,20984700
+Original Budget,ORGB,2025,year,2025,,line_item,43,Operational Cost and Other Cost,4100,Alfred Duma,KZN238,137360173
+Original Budget,ORGB,2025,year,2025,,line_item,44,Disposal of Fixed and Intangible Assets,4200,Alfred Duma,KZN238,6321660
+Original Budget,ORGB,2025,year,2025,,line_item,45,Other Losses,4300,Alfred Duma,KZN238,1784400
+Original Budget,ORGB,2025,year,2025,,line_item,48,Transfers and subsidies - capital (monetary allocations),4600,Alfred Duma,KZN238,92378244
+Original Budget,ORGB,2025,year,2025,,line_item,2,Service charges - Electricity,300,Newcastle,KZN252,870386685
+Original Budget,ORGB,2025,year,2025,,line_item,3,Service charges - Water,400,Newcastle,KZN252,237039674
+Original Budget,ORGB,2025,year,2025,,line_item,4,Service charges - Waste Water Management,500,Newcastle,KZN252,142374683
+Original Budget,ORGB,2025,year,2025,,line_item,5,Service charges - Waste Management,600,Newcastle,KZN252,114956623
+Original Budget,ORGB,2025,year,2025,,line_item,6,Sale of Goods and Rendering of Services,700,Newcastle,KZN252,14166498
+Original Budget,ORGB,2025,year,2025,,line_item,9,Interest earned from Receivables,1000,Newcastle,KZN252,993413
+Original Budget,ORGB,2025,year,2025,,line_item,10,Interest earned from Current and Non Current Assets,1100,Newcastle,KZN252,5591537
+Original Budget,ORGB,2025,year,2025,,line_item,13,Rental from Fixed Assets,1400,Newcastle,KZN252,11643319
+Original Budget,ORGB,2025,year,2025,,line_item,18,Operational Revenue,1600,Newcastle,KZN252,1354838
+Original Budget,ORGB,2025,year,2025,,line_item,20,Property rates,1800,Newcastle,KZN252,389490296
+Original Budget,ORGB,2025,year,2025,,line_item,22,"Fines, penalties and forfeits",2000,Newcastle,KZN252,7600938
+Original Budget,ORGB,2025,year,2025,,line_item,23,Licences or permits,2100,Newcastle,KZN252,35901
+Original Budget,ORGB,2025,year,2025,,line_item,24,Transfer and subsidies - Operational,2200,Newcastle,KZN252,676117627
+Original Budget,ORGB,2025,year,2025,,line_item,25,Interest Receivables,2300,Newcastle,KZN252,3147000
+Original Budget,ORGB,2025,year,2025,,line_item,28,Gains on Disposal of Fixed and Intangible Assets,2600,Newcastle,KZN252,5757000
+Original Budget,ORGB,2025,year,2025,,line_item,33,Employee related costs,3100,Newcastle,KZN252,721545772
+Original Budget,ORGB,2025,year,2025,,line_item,34,Remuneration of councillors,3200,Newcastle,KZN252,27442548
+Original Budget,ORGB,2025,year,2025,,line_item,35,Bulk purchases - electricity,3300,Newcastle,KZN252,700497295
+Original Budget,ORGB,2025,year,2025,,line_item,36,Inventory consumed,3400,Newcastle,KZN252,138266600
+Original Budget,ORGB,2025,year,2025,,line_item,37,Debt impairment,3500,Newcastle,KZN252,200548071
+Original Budget,ORGB,2025,year,2025,,line_item,38,"Depreciation, Amortisation and Impairment",3600,Newcastle,KZN252,352716394
+Original Budget,ORGB,2025,year,2025,,line_item,39,"Interest, Dividends and Rent on Land",3700,Newcastle,KZN252,30300149
+Original Budget,ORGB,2025,year,2025,,line_item,40,Contracted services,3800,Newcastle,KZN252,202111819
+Original Budget,ORGB,2025,year,2025,,line_item,42,Irrecoverable debts written off,4000,Newcastle,KZN252,93659255
+Original Budget,ORGB,2025,year,2025,,line_item,43,Operational Cost and Other Cost,4100,Newcastle,KZN252,150371623
+Original Budget,ORGB,2025,year,2025,,line_item,48,Transfers and subsidies - capital (monetary allocations),4600,Newcastle,KZN252,162376373
+Original Budget,ORGB,2025,year,2025,,line_item,2,Service charges - Electricity,300,uMhlathuze,KZN282,2542822400
+Original Budget,ORGB,2025,year,2025,,line_item,3,Service charges - Water,400,uMhlathuze,KZN282,643500000
+Original Budget,ORGB,2025,year,2025,,line_item,4,Service charges - Waste Water Management,500,uMhlathuze,KZN282,132281600
+Original Budget,ORGB,2025,year,2025,,line_item,5,Service charges - Waste Management,600,uMhlathuze,KZN282,120401900
+Original Budget,ORGB,2025,year,2025,,line_item,6,Sale of Goods and Rendering of Services,700,uMhlathuze,KZN282,75525600
+Original Budget,ORGB,2025,year,2025,,line_item,7,Agency services,800,uMhlathuze,KZN282,8364800
+Original Budget,ORGB,2025,year,2025,,line_item,9,Interest earned from Receivables,1000,uMhlathuze,KZN282,29400
+Original Budget,ORGB,2025,year,2025,,line_item,10,Interest earned from Current and Non Current Assets,1100,uMhlathuze,KZN282,45000000
+Original Budget,ORGB,2025,year,2025,,line_item,12,Rent on Land,1300,uMhlathuze,KZN282,1911700
+Original Budget,ORGB,2025,year,2025,,line_item,13,Rental from Fixed Assets,1400,uMhlathuze,KZN282,19840400
+Original Budget,ORGB,2025,year,2025,,line_item,18,Operational Revenue,1600,uMhlathuze,KZN282,11627000
+Original Budget,ORGB,2025,year,2025,,line_item,20,Property rates,1800,uMhlathuze,KZN282,778223600
+Original Budget,ORGB,2025,year,2025,,line_item,21,Surcharges and Taxes,1900,uMhlathuze,KZN282,6207900
+Original Budget,ORGB,2025,year,2025,,line_item,22,"Fines, penalties and forfeits",2000,uMhlathuze,KZN282,12283600
+Original Budget,ORGB,2025,year,2025,,line_item,23,Licences or permits,2100,uMhlathuze,KZN282,3631700
+Original Budget,ORGB,2025,year,2025,,line_item,24,Transfer and subsidies - Operational,2200,uMhlathuze,KZN282,587345000
+Original Budget,ORGB,2025,year,2025,,line_item,25,Interest Receivables,2300,uMhlathuze,KZN282,870000
+Original Budget,ORGB,2025,year,2025,,line_item,29,Other Gains,2700,uMhlathuze,KZN282,609585200
+Original Budget,ORGB,2025,year,2025,,line_item,33,Employee related costs,3100,uMhlathuze,KZN282,1257067700
+Original Budget,ORGB,2025,year,2025,,line_item,34,Remuneration of councillors,3200,uMhlathuze,KZN282,35202700
+Original Budget,ORGB,2025,year,2025,,line_item,35,Bulk purchases - electricity,3300,uMhlathuze,KZN282,1802030900
+Original Budget,ORGB,2025,year,2025,,line_item,36,Inventory consumed,3400,uMhlathuze,KZN282,492833600
+Original Budget,ORGB,2025,year,2025,,line_item,37,Debt impairment,3500,uMhlathuze,KZN282,274732500
+Original Budget,ORGB,2025,year,2025,,line_item,38,"Depreciation, Amortisation and Impairment",3600,uMhlathuze,KZN282,305949500
+Original Budget,ORGB,2025,year,2025,,line_item,39,"Interest, Dividends and Rent on Land",3700,uMhlathuze,KZN282,178823500
+Original Budget,ORGB,2025,year,2025,,line_item,40,Contracted services,3800,uMhlathuze,KZN282,475795300
+Original Budget,ORGB,2025,year,2025,,line_item,41,Transfers and subsidies,3900,uMhlathuze,KZN282,7582000
+Original Budget,ORGB,2025,year,2025,,line_item,43,Operational Cost and Other Cost,4100,uMhlathuze,KZN282,389896200
+Original Budget,ORGB,2025,year,2025,,line_item,45,Other Losses,4300,uMhlathuze,KZN282,370004400
+Original Budget,ORGB,2025,year,2025,,line_item,48,Transfers and subsidies - capital (monetary allocations),4600,uMhlathuze,KZN282,219003000
+Original Budget,ORGB,2025,year,2025,,line_item,2,Service charges - Electricity,300,KwaDukuza,KZN292,1398776342
+Original Budget,ORGB,2025,year,2025,,line_item,5,Service charges - Waste Management,600,KwaDukuza,KZN292,103073780
+Original Budget,ORGB,2025,year,2025,,line_item,6,Sale of Goods and Rendering of Services,700,KwaDukuza,KZN292,37375568
+Original Budget,ORGB,2025,year,2025,,line_item,7,Agency services,800,KwaDukuza,KZN292,14688960
+Original Budget,ORGB,2025,year,2025,,line_item,9,Interest earned from Receivables,1000,KwaDukuza,KZN292,11000000
+Original Budget,ORGB,2025,year,2025,,line_item,10,Interest earned from Current and Non Current Assets,1100,KwaDukuza,KZN292,54422996
+Original Budget,ORGB,2025,year,2025,,line_item,13,Rental from Fixed Assets,1400,KwaDukuza,KZN292,3027707
+Original Budget,ORGB,2025,year,2025,,line_item,18,Operational Revenue,1600,KwaDukuza,KZN292,22090391
+Original Budget,ORGB,2025,year,2025,,line_item,20,Property rates,1800,KwaDukuza,KZN292,731911715
+Original Budget,ORGB,2025,year,2025,,line_item,22,"Fines, penalties and forfeits",2000,KwaDukuza,KZN292,33514844
+Original Budget,ORGB,2025,year,2025,,line_item,23,Licences or permits,2100,KwaDukuza,KZN292,976440
+Original Budget,ORGB,2025,year,2025,,line_item,24,Transfer and subsidies - Operational,2200,KwaDukuza,KZN292,300342750
+Original Budget,ORGB,2025,year,2025,,line_item,29,Other Gains,2700,KwaDukuza,KZN292,5000000
+Original Budget,ORGB,2025,year,2025,,line_item,33,Employee related costs,3100,KwaDukuza,KZN292,597944347
+Original Budget,ORGB,2025,year,2025,,line_item,34,Remuneration of councillors,3200,KwaDukuza,KZN292,37823274
+Original Budget,ORGB,2025,year,2025,,line_item,35,Bulk purchases - electricity,3300,KwaDukuza,KZN292,1238435507
+Original Budget,ORGB,2025,year,2025,,line_item,36,Inventory consumed,3400,KwaDukuza,KZN292,26356706
+Original Budget,ORGB,2025,year,2025,,line_item,37,Debt impairment,3500,KwaDukuza,KZN292,27848232
+Original Budget,ORGB,2025,year,2025,,line_item,38,"Depreciation, Amortisation and Impairment",3600,KwaDukuza,KZN292,170888318
+Original Budget,ORGB,2025,year,2025,,line_item,39,"Interest, Dividends and Rent on Land",3700,KwaDukuza,KZN292,15989000
+Original Budget,ORGB,2025,year,2025,,line_item,40,Contracted services,3800,KwaDukuza,KZN292,400317066
+Original Budget,ORGB,2025,year,2025,,line_item,41,Transfers and subsidies,3900,KwaDukuza,KZN292,27350882
+Original Budget,ORGB,2025,year,2025,,line_item,42,Irrecoverable debts written off,4000,KwaDukuza,KZN292,2840000
+Original Budget,ORGB,2025,year,2025,,line_item,43,Operational Cost and Other Cost,4100,KwaDukuza,KZN292,147966775
+Original Budget,ORGB,2025,year,2025,,line_item,44,Disposal of Fixed and Intangible Assets,4200,KwaDukuza,KZN292,8250000
+Original Budget,ORGB,2025,year,2025,,line_item,45,Other Losses,4300,KwaDukuza,KZN292,14127000
+Original Budget,ORGB,2025,year,2025,,line_item,48,Transfers and subsidies - capital (monetary allocations),4600,KwaDukuza,KZN292,79299550

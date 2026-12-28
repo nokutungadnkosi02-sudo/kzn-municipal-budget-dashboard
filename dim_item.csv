@@ -1,0 +1,46 @@
+"item_code","item_label","item_type"
+300,Service charges - Electricity,Revenue
+400,Service charges - Water,Revenue
+500,Service charges - Waste Water Management,Revenue
+600,Service charges - Waste Management,Revenue
+700,Sale of Goods and Rendering of Services,Revenue
+800,Agency services,Revenue
+900,Interest - Deemed Interest,Revenue
+1000,Interest earned from Receivables,Revenue
+1100,Interest earned from Current and Non Current Assets,Revenue
+1300,Rent on Land,Revenue
+1400,Rental from Fixed Assets,Revenue
+1500,Licence or permits,Revenue
+1570,Construction Contract Revenue,Revenue
+1590,Development Charges,Revenue
+1600,Operational Revenue,Revenue
+1800,Property rates,Revenue
+1900,Surcharges and Taxes,Revenue
+2000,"Fines, penalties and forfeits",Revenue
+2100,Licences or permits,Revenue
+2200,Transfer and subsidies - Operational,Revenue
+2300,Interest Receivables,Revenue
+2400,Fuel Levy,Revenue
+2600,Gains on Disposal of Fixed and Intangible Assets,Revenue
+2700,Other Gains,Revenue
+2800,Discontinued Operations,Revenue
+3100,Employee related costs,Expenditure
+3200,Remuneration of councillors,Expenditure
+3300,Bulk purchases - electricity,Expenditure
+3400,Inventory consumed,Expenditure
+3500,Debt impairment,Expenditure
+3600,"Depreciation, Amortisation and Impairment",Expenditure
+3700,"Interest, Dividends and Rent on Land",Expenditure
+3800,Contracted services,Expenditure
+3900,Transfers and subsidies,Expenditure
+4000,Irrecoverable debts written off,Expenditure
+4100,Operational Cost and Other Cost,Expenditure
+4200,Disposal of Fixed and Intangible Assets,Expenditure
+4300,Other Losses,Expenditure
+4600,Transfers and subsidies - capital (monetary allocations),Other
+4700,Transfers and subsidies - capital (in-kind),Other
+5100,Share of Surplus/Deficit attributable to Joint Venture,Other
+5500,Intercompany/Parent subsidiary transactions,Other
+2500,Operational Revenue,Revenue
+5400,Share of Surplus/Deficit attributable to Associate,Other
+4900,Income Tax,Other

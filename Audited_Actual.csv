@@ -1,0 +1,316 @@
+﻿amount_type.label,amount_type.code,financial_period.period,period_length.length,financial_year_end.year,item.composition,item.return_form_structure,item.position_in_return_form,item.label,item.code,demarcation.label,demarcation.code,amount.sum
+Audited Actual,AUDA,2025,year,2025,,line_item,2,Service charges - Electricity,300,eThekwini,ETH,19397410601
+Audited Actual,AUDA,2025,year,2025,,line_item,3,Service charges - Water,400,eThekwini,ETH,7283848562
+Audited Actual,AUDA,2025,year,2025,,line_item,4,Service charges - Waste Water Management,500,eThekwini,ETH,1602464913
+Audited Actual,AUDA,2025,year,2025,,line_item,5,Service charges - Waste Management,600,eThekwini,ETH,1052469646
+Audited Actual,AUDA,2025,year,2025,,line_item,6,Sale of Goods and Rendering of Services,700,eThekwini,ETH,287814522
+Audited Actual,AUDA,2025,year,2025,,line_item,7,Agency services,800,eThekwini,ETH,35416967
+Audited Actual,AUDA,2025,year,2025,,line_item,8,Interest - Deemed Interest,900,eThekwini,ETH,3244728
+Audited Actual,AUDA,2025,year,2025,,line_item,9,Interest earned from Receivables,1000,eThekwini,ETH,1613526073
+Audited Actual,AUDA,2025,year,2025,,line_item,10,Interest earned from Current and Non Current Assets,1100,eThekwini,ETH,595763169
+Audited Actual,AUDA,2025,year,2025,,line_item,12,Rent on Land,1300,eThekwini,ETH,799827
+Audited Actual,AUDA,2025,year,2025,,line_item,13,Rental from Fixed Assets,1400,eThekwini,ETH,702728328
+Audited Actual,AUDA,2025,year,2025,,line_item,14,Licence or permits,1500,eThekwini,ETH,3931452
+Audited Actual,AUDA,2025,year,2025,,line_item,16,Construction Contract Revenue,1570,eThekwini,ETH,452170826
+Audited Actual,AUDA,2025,year,2025,,line_item,17,Development Charges,1590,eThekwini,ETH,7968109
+Audited Actual,AUDA,2025,year,2025,,line_item,18,Operational Revenue,1600,eThekwini,ETH,477518194
+Audited Actual,AUDA,2025,year,2025,,line_item,20,Property rates,1800,eThekwini,ETH,13518814085
+Audited Actual,AUDA,2025,year,2025,,line_item,21,Surcharges and Taxes,1900,eThekwini,ETH,421922459
+Audited Actual,AUDA,2025,year,2025,,line_item,22,"Fines, penalties and forfeits",2000,eThekwini,ETH,360865179
+Audited Actual,AUDA,2025,year,2025,,line_item,23,Licences or permits,2100,eThekwini,ETH,55832390
+Audited Actual,AUDA,2025,year,2025,,line_item,24,Transfer and subsidies - Operational,2200,eThekwini,ETH,5620456633
+Audited Actual,AUDA,2025,year,2025,,line_item,25,Interest Receivables,2300,eThekwini,ETH,731978828
+Audited Actual,AUDA,2025,year,2025,,line_item,26,Fuel Levy,2400,eThekwini,ETH,3742866000
+Audited Actual,AUDA,2025,year,2025,,line_item,28,Gains on Disposal of Fixed and Intangible Assets,2600,eThekwini,ETH,52254358
+Audited Actual,AUDA,2025,year,2025,,line_item,29,Other Gains,2700,eThekwini,ETH,409823126
+Audited Actual,AUDA,2025,year,2025,,line_item,30,Discontinued Operations,2800,eThekwini,ETH,20404345
+Audited Actual,AUDA,2025,year,2025,,subtotal,31,Total Revenue (excluding capital transfers and contributions),2900,eThekwini,ETH,58452293320
+Audited Actual,AUDA,2025,year,2025,,line_item,33,Employee related costs,3100,eThekwini,ETH,14137918365
+Audited Actual,AUDA,2025,year,2025,,line_item,34,Remuneration of councillors,3200,eThekwini,ETH,149291300
+Audited Actual,AUDA,2025,year,2025,,line_item,35,Bulk purchases - electricity,3300,eThekwini,ETH,17001716705
+Audited Actual,AUDA,2025,year,2025,,line_item,36,Inventory consumed,3400,eThekwini,ETH,4105334769
+Audited Actual,AUDA,2025,year,2025,,line_item,37,Debt impairment,3500,eThekwini,ETH,7089134118
+Audited Actual,AUDA,2025,year,2025,,line_item,38,"Depreciation, Amortisation and Impairment",3600,eThekwini,ETH,3279333603
+Audited Actual,AUDA,2025,year,2025,,line_item,39,"Interest, Dividends and Rent on Land",3700,eThekwini,ETH,1079426446
+Audited Actual,AUDA,2025,year,2025,,line_item,40,Contracted services,3800,eThekwini,ETH,7609371627
+Audited Actual,AUDA,2025,year,2025,,line_item,41,Transfers and subsidies,3900,eThekwini,ETH,485978139
+Audited Actual,AUDA,2025,year,2025,,line_item,42,Irrecoverable debts written off,4000,eThekwini,ETH,32707
+Audited Actual,AUDA,2025,year,2025,,line_item,43,Operational Cost and Other Cost,4100,eThekwini,ETH,2778262755
+Audited Actual,AUDA,2025,year,2025,,line_item,44,Disposal of Fixed and Intangible Assets,4200,eThekwini,ETH,30973539
+Audited Actual,AUDA,2025,year,2025,,line_item,45,Other Losses,4300,eThekwini,ETH,3134849166
+Audited Actual,AUDA,2025,year,2025,,subtotal,46,Total Expenditure,4400,eThekwini,ETH,60881623239
+Audited Actual,AUDA,2025,year,2025,,subtotal,47,Surplus/(Deficit),4500,eThekwini,ETH,-2429329919
+Audited Actual,AUDA,2025,year,2025,,line_item,48,Transfers and subsidies - capital (monetary allocations),4600,eThekwini,ETH,2734590205
+Audited Actual,AUDA,2025,year,2025,,line_item,49,Transfers and subsidies - capital (in-kind),4700,eThekwini,ETH,9562343
+Audited Actual,AUDA,2025,year,2025,,subtotal,50,Surplus/(Deficit) after capital transfers and contributions,4800,eThekwini,ETH,314822629
+Audited Actual,AUDA,2025,year,2025,,subtotal,52,Surplus/(Deficit) after income tax,5000,eThekwini,ETH,314822629
+Audited Actual,AUDA,2025,year,2025,,line_item,53,Share of Surplus/Deficit attributable to Joint Venture,5100,eThekwini,ETH,2259939
+Audited Actual,AUDA,2025,year,2025,,subtotal,55,Surplus/(Deficit) attributable to municipality,5300,eThekwini,ETH,317082568
+Audited Actual,AUDA,2025,year,2025,,line_item,57,Intercompany/Parent subsidiary transactions,5500,eThekwini,ETH,470942983
+Audited Actual,AUDA,2025,year,2025,,subtotal,58,Surplus/(Deficit) for the year,5600,eThekwini,ETH,788025551
+Audited Actual,AUDA,2025,year,2025,,line_item,2,Service charges - Electricity,300,Umdoni,KZN212,969
+Audited Actual,AUDA,2025,year,2025,,line_item,5,Service charges - Waste Management,600,Umdoni,KZN212,12429913
+Audited Actual,AUDA,2025,year,2025,,line_item,6,Sale of Goods and Rendering of Services,700,Umdoni,KZN212,3451716
+Audited Actual,AUDA,2025,year,2025,,line_item,7,Agency services,800,Umdoni,KZN212,2338614
+Audited Actual,AUDA,2025,year,2025,,line_item,9,Interest earned from Receivables,1000,Umdoni,KZN212,2056441
+Audited Actual,AUDA,2025,year,2025,,line_item,10,Interest earned from Current and Non Current Assets,1100,Umdoni,KZN212,14036859
+Audited Actual,AUDA,2025,year,2025,,line_item,13,Rental from Fixed Assets,1400,Umdoni,KZN212,7339648
+Audited Actual,AUDA,2025,year,2025,,line_item,14,Licence or permits,1500,Umdoni,KZN212,7130
+Audited Actual,AUDA,2025,year,2025,,line_item,16,Construction Contract Revenue,1570,Umdoni,KZN212,9988696
+Audited Actual,AUDA,2025,year,2025,,line_item,18,Operational Revenue,1600,Umdoni,KZN212,483948
+Audited Actual,AUDA,2025,year,2025,,line_item,20,Property rates,1800,Umdoni,KZN212,129634057
+Audited Actual,AUDA,2025,year,2025,,line_item,22,"Fines, penalties and forfeits",2000,Umdoni,KZN212,1330462
+Audited Actual,AUDA,2025,year,2025,,line_item,23,Licences or permits,2100,Umdoni,KZN212,3103861
+Audited Actual,AUDA,2025,year,2025,,line_item,24,Transfer and subsidies - Operational,2200,Umdoni,KZN212,210610101
+Audited Actual,AUDA,2025,year,2025,,line_item,25,Interest Receivables,2300,Umdoni,KZN212,14456215
+Audited Actual,AUDA,2025,year,2025,,subtotal,31,Total Revenue (excluding capital transfers and contributions),2900,Umdoni,KZN212,411268630
+Audited Actual,AUDA,2025,year,2025,,line_item,33,Employee related costs,3100,Umdoni,KZN212,162242722
+Audited Actual,AUDA,2025,year,2025,,line_item,34,Remuneration of councillors,3200,Umdoni,KZN212,16853179
+Audited Actual,AUDA,2025,year,2025,,line_item,36,Inventory consumed,3400,Umdoni,KZN212,6145323
+Audited Actual,AUDA,2025,year,2025,,line_item,37,Debt impairment,3500,Umdoni,KZN212,-225989
+Audited Actual,AUDA,2025,year,2025,,line_item,38,"Depreciation, Amortisation and Impairment",3600,Umdoni,KZN212,49764384
+Audited Actual,AUDA,2025,year,2025,,line_item,39,"Interest, Dividends and Rent on Land",3700,Umdoni,KZN212,1178195
+Audited Actual,AUDA,2025,year,2025,,line_item,40,Contracted services,3800,Umdoni,KZN212,107542599
+Audited Actual,AUDA,2025,year,2025,,line_item,41,Transfers and subsidies,3900,Umdoni,KZN212,3308788
+Audited Actual,AUDA,2025,year,2025,,line_item,42,Irrecoverable debts written off,4000,Umdoni,KZN212,26419375
+Audited Actual,AUDA,2025,year,2025,,line_item,43,Operational Cost and Other Cost,4100,Umdoni,KZN212,56496892
+Audited Actual,AUDA,2025,year,2025,,line_item,44,Disposal of Fixed and Intangible Assets,4200,Umdoni,KZN212,236223
+Audited Actual,AUDA,2025,year,2025,,line_item,45,Other Losses,4300,Umdoni,KZN212,547900
+Audited Actual,AUDA,2025,year,2025,,subtotal,46,Total Expenditure,4400,Umdoni,KZN212,430509591
+Audited Actual,AUDA,2025,year,2025,,subtotal,47,Surplus/(Deficit),4500,Umdoni,KZN212,-19240961
+Audited Actual,AUDA,2025,year,2025,,line_item,48,Transfers and subsidies - capital (monetary allocations),4600,Umdoni,KZN212,36852047
+Audited Actual,AUDA,2025,year,2025,,line_item,49,Transfers and subsidies - capital (in-kind),4700,Umdoni,KZN212,85218
+Audited Actual,AUDA,2025,year,2025,,subtotal,50,Surplus/(Deficit) after capital transfers and contributions,4800,Umdoni,KZN212,17696304
+Audited Actual,AUDA,2025,year,2025,,subtotal,52,Surplus/(Deficit) after income tax,5000,Umdoni,KZN212,17696304
+Audited Actual,AUDA,2025,year,2025,,subtotal,55,Surplus/(Deficit) attributable to municipality,5300,Umdoni,KZN212,17696304
+Audited Actual,AUDA,2025,year,2025,,subtotal,58,Surplus/(Deficit) for the year,5600,Umdoni,KZN212,17696304
+Audited Actual,AUDA,2025,year,2025,,line_item,2,Service charges - Electricity,300,Ray Nkonyeni,KZN216,194163298
+Audited Actual,AUDA,2025,year,2025,,line_item,5,Service charges - Waste Management,600,Ray Nkonyeni,KZN216,64481115
+Audited Actual,AUDA,2025,year,2025,,line_item,6,Sale of Goods and Rendering of Services,700,Ray Nkonyeni,KZN216,9336731
+Audited Actual,AUDA,2025,year,2025,,line_item,7,Agency services,800,Ray Nkonyeni,KZN216,11957288
+Audited Actual,AUDA,2025,year,2025,,line_item,9,Interest earned from Receivables,1000,Ray Nkonyeni,KZN216,10415313
+Audited Actual,AUDA,2025,year,2025,,line_item,10,Interest earned from Current and Non Current Assets,1100,Ray Nkonyeni,KZN216,11067518
+Audited Actual,AUDA,2025,year,2025,,line_item,13,Rental from Fixed Assets,1400,Ray Nkonyeni,KZN216,4187515
+Audited Actual,AUDA,2025,year,2025,,line_item,14,Licence or permits,1500,Ray Nkonyeni,KZN216,511459
+Audited Actual,AUDA,2025,year,2025,,line_item,16,Construction Contract Revenue,1570,Ray Nkonyeni,KZN216,10550287
+Audited Actual,AUDA,2025,year,2025,,line_item,18,Operational Revenue,1600,Ray Nkonyeni,KZN216,2745910
+Audited Actual,AUDA,2025,year,2025,,line_item,20,Property rates,1800,Ray Nkonyeni,KZN216,532725193
+Audited Actual,AUDA,2025,year,2025,,line_item,22,"Fines, penalties and forfeits",2000,Ray Nkonyeni,KZN216,43560274
+Audited Actual,AUDA,2025,year,2025,,line_item,23,Licences or permits,2100,Ray Nkonyeni,KZN216,837065
+Audited Actual,AUDA,2025,year,2025,,line_item,24,Transfer and subsidies - Operational,2200,Ray Nkonyeni,KZN216,356798091
+Audited Actual,AUDA,2025,year,2025,,line_item,25,Interest Receivables,2300,Ray Nkonyeni,KZN216,36019898
+Audited Actual,AUDA,2025,year,2025,,line_item,28,Gains on Disposal of Fixed and Intangible Assets,2600,Ray Nkonyeni,KZN216,-930681
+Audited Actual,AUDA,2025,year,2025,,line_item,29,Other Gains,2700,Ray Nkonyeni,KZN216,29139687
+Audited Actual,AUDA,2025,year,2025,,subtotal,31,Total Revenue (excluding capital transfers and contributions),2900,Ray Nkonyeni,KZN216,1317565961
+Audited Actual,AUDA,2025,year,2025,,line_item,33,Employee related costs,3100,Ray Nkonyeni,KZN216,589974897
+Audited Actual,AUDA,2025,year,2025,,line_item,34,Remuneration of councillors,3200,Ray Nkonyeni,KZN216,36957670
+Audited Actual,AUDA,2025,year,2025,,line_item,35,Bulk purchases - electricity,3300,Ray Nkonyeni,KZN216,177510341
+Audited Actual,AUDA,2025,year,2025,,line_item,36,Inventory consumed,3400,Ray Nkonyeni,KZN216,13508902
+Audited Actual,AUDA,2025,year,2025,,line_item,37,Debt impairment,3500,Ray Nkonyeni,KZN216,100360436
+Audited Actual,AUDA,2025,year,2025,,line_item,38,"Depreciation, Amortisation and Impairment",3600,Ray Nkonyeni,KZN216,118013087
+Audited Actual,AUDA,2025,year,2025,,line_item,39,"Interest, Dividends and Rent on Land",3700,Ray Nkonyeni,KZN216,31134531
+Audited Actual,AUDA,2025,year,2025,,line_item,40,Contracted services,3800,Ray Nkonyeni,KZN216,240598546
+Audited Actual,AUDA,2025,year,2025,,line_item,41,Transfers and subsidies,3900,Ray Nkonyeni,KZN216,18975548
+Audited Actual,AUDA,2025,year,2025,,line_item,42,Irrecoverable debts written off,4000,Ray Nkonyeni,KZN216,5852607
+Audited Actual,AUDA,2025,year,2025,,line_item,43,Operational Cost and Other Cost,4100,Ray Nkonyeni,KZN216,158103285
+Audited Actual,AUDA,2025,year,2025,,line_item,44,Disposal of Fixed and Intangible Assets,4200,Ray Nkonyeni,KZN216,1655814
+Audited Actual,AUDA,2025,year,2025,,subtotal,46,Total Expenditure,4400,Ray Nkonyeni,KZN216,1492645664
+Audited Actual,AUDA,2025,year,2025,,subtotal,47,Surplus/(Deficit),4500,Ray Nkonyeni,KZN216,-175079703
+Audited Actual,AUDA,2025,year,2025,,line_item,48,Transfers and subsidies - capital (monetary allocations),4600,Ray Nkonyeni,KZN216,103225114
+Audited Actual,AUDA,2025,year,2025,,subtotal,50,Surplus/(Deficit) after capital transfers and contributions,4800,Ray Nkonyeni,KZN216,-71854589
+Audited Actual,AUDA,2025,year,2025,,subtotal,52,Surplus/(Deficit) after income tax,5000,Ray Nkonyeni,KZN216,-71854589
+Audited Actual,AUDA,2025,year,2025,,subtotal,55,Surplus/(Deficit) attributable to municipality,5300,Ray Nkonyeni,KZN216,-71854589
+Audited Actual,AUDA,2025,year,2025,,subtotal,58,Surplus/(Deficit) for the year,5600,Ray Nkonyeni,KZN216,-71854589
+Audited Actual,AUDA,2025,year,2025,,line_item,2,Service charges - Electricity,300,Msunduzi,KZN225,3446991985
+Audited Actual,AUDA,2025,year,2025,,line_item,3,Service charges - Water,400,Msunduzi,KZN225,1116556874
+Audited Actual,AUDA,2025,year,2025,,line_item,4,Service charges - Waste Water Management,500,Msunduzi,KZN225,246394651
+Audited Actual,AUDA,2025,year,2025,,line_item,5,Service charges - Waste Management,600,Msunduzi,KZN225,158733588
+Audited Actual,AUDA,2025,year,2025,,line_item,6,Sale of Goods and Rendering of Services,700,Msunduzi,KZN225,15052645
+Audited Actual,AUDA,2025,year,2025,,line_item,7,Agency services,800,Msunduzi,KZN225,3013565
+Audited Actual,AUDA,2025,year,2025,,line_item,9,Interest earned from Receivables,1000,Msunduzi,KZN225,426881732
+Audited Actual,AUDA,2025,year,2025,,line_item,10,Interest earned from Current and Non Current Assets,1100,Msunduzi,KZN225,33902228
+Audited Actual,AUDA,2025,year,2025,,line_item,13,Rental from Fixed Assets,1400,Msunduzi,KZN225,31377366
+Audited Actual,AUDA,2025,year,2025,,line_item,14,Licence or permits,1500,Msunduzi,KZN225,2127135
+Audited Actual,AUDA,2025,year,2025,,line_item,18,Operational Revenue,1600,Msunduzi,KZN225,38510426
+Audited Actual,AUDA,2025,year,2025,,line_item,20,Property rates,1800,Msunduzi,KZN225,1696664605
+Audited Actual,AUDA,2025,year,2025,,line_item,22,"Fines, penalties and forfeits",2000,Msunduzi,KZN225,20017689
+Audited Actual,AUDA,2025,year,2025,,line_item,24,Transfer and subsidies - Operational,2200,Msunduzi,KZN225,981890473
+Audited Actual,AUDA,2025,year,2025,,line_item,25,Interest Receivables,2300,Msunduzi,KZN225,135058566
+Audited Actual,AUDA,2025,year,2025,,line_item,28,Gains on Disposal of Fixed and Intangible Assets,2600,Msunduzi,KZN225,5263167
+Audited Actual,AUDA,2025,year,2025,,line_item,29,Other Gains,2700,Msunduzi,KZN225,29716254
+Audited Actual,AUDA,2025,year,2025,,subtotal,31,Total Revenue (excluding capital transfers and contributions),2900,Msunduzi,KZN225,8388152949
+Audited Actual,AUDA,2025,year,2025,,line_item,33,Employee related costs,3100,Msunduzi,KZN225,1677546754
+Audited Actual,AUDA,2025,year,2025,,line_item,34,Remuneration of councillors,3200,Msunduzi,KZN225,58382287
+Audited Actual,AUDA,2025,year,2025,,line_item,35,Bulk purchases - electricity,3300,Msunduzi,KZN225,3061987658
+Audited Actual,AUDA,2025,year,2025,,line_item,36,Inventory consumed,3400,Msunduzi,KZN225,1167260596
+Audited Actual,AUDA,2025,year,2025,,line_item,37,Debt impairment,3500,Msunduzi,KZN225,1231878008
+Audited Actual,AUDA,2025,year,2025,,line_item,38,"Depreciation, Amortisation and Impairment",3600,Msunduzi,KZN225,337233225
+Audited Actual,AUDA,2025,year,2025,,line_item,39,"Interest, Dividends and Rent on Land",3700,Msunduzi,KZN225,118420278
+Audited Actual,AUDA,2025,year,2025,,line_item,40,Contracted services,3800,Msunduzi,KZN225,981764671
+Audited Actual,AUDA,2025,year,2025,,line_item,41,Transfers and subsidies,3900,Msunduzi,KZN225,18386497
+Audited Actual,AUDA,2025,year,2025,,line_item,42,Irrecoverable debts written off,4000,Msunduzi,KZN225,8967184
+Audited Actual,AUDA,2025,year,2025,,line_item,43,Operational Cost and Other Cost,4100,Msunduzi,KZN225,204663281
+Audited Actual,AUDA,2025,year,2025,,line_item,44,Disposal of Fixed and Intangible Assets,4200,Msunduzi,KZN225,10358978
+Audited Actual,AUDA,2025,year,2025,,line_item,45,Other Losses,4300,Msunduzi,KZN225,21985944
+Audited Actual,AUDA,2025,year,2025,,subtotal,46,Total Expenditure,4400,Msunduzi,KZN225,8898835361
+Audited Actual,AUDA,2025,year,2025,,subtotal,47,Surplus/(Deficit),4500,Msunduzi,KZN225,-510682412
+Audited Actual,AUDA,2025,year,2025,,line_item,48,Transfers and subsidies - capital (monetary allocations),4600,Msunduzi,KZN225,389291550
+Audited Actual,AUDA,2025,year,2025,,line_item,49,Transfers and subsidies - capital (in-kind),4700,Msunduzi,KZN225,746494
+Audited Actual,AUDA,2025,year,2025,,subtotal,50,Surplus/(Deficit) after capital transfers and contributions,4800,Msunduzi,KZN225,-120644368
+Audited Actual,AUDA,2025,year,2025,,subtotal,52,Surplus/(Deficit) after income tax,5000,Msunduzi,KZN225,-120644368
+Audited Actual,AUDA,2025,year,2025,,subtotal,55,Surplus/(Deficit) attributable to municipality,5300,Msunduzi,KZN225,-120644368
+Audited Actual,AUDA,2025,year,2025,,subtotal,58,Surplus/(Deficit) for the year,5600,Msunduzi,KZN225,-120644368
+Audited Actual,AUDA,2025,year,2025,,line_item,2,Service charges - Electricity,300,Alfred Duma,KZN238,547744871
+Audited Actual,AUDA,2025,year,2025,,line_item,5,Service charges - Waste Management,600,Alfred Duma,KZN238,35231689
+Audited Actual,AUDA,2025,year,2025,,line_item,6,Sale of Goods and Rendering of Services,700,Alfred Duma,KZN238,1648486
+Audited Actual,AUDA,2025,year,2025,,line_item,7,Agency services,800,Alfred Duma,KZN238,3872755
+Audited Actual,AUDA,2025,year,2025,,line_item,9,Interest earned from Receivables,1000,Alfred Duma,KZN238,16323536
+Audited Actual,AUDA,2025,year,2025,,line_item,10,Interest earned from Current and Non Current Assets,1100,Alfred Duma,KZN238,45037333
+Audited Actual,AUDA,2025,year,2025,,line_item,13,Rental from Fixed Assets,1400,Alfred Duma,KZN238,3308707
+Audited Actual,AUDA,2025,year,2025,,line_item,14,Licence or permits,1500,Alfred Duma,KZN238,4026004
+Audited Actual,AUDA,2025,year,2025,,line_item,16,Construction Contract Revenue,1570,Alfred Duma,KZN238,9565217
+Audited Actual,AUDA,2025,year,2025,,line_item,18,Operational Revenue,1600,Alfred Duma,KZN238,6922495
+Audited Actual,AUDA,2025,year,2025,,line_item,20,Property rates,1800,Alfred Duma,KZN238,324591088
+Audited Actual,AUDA,2025,year,2025,,line_item,22,"Fines, penalties and forfeits",2000,Alfred Duma,KZN238,16003166
+Audited Actual,AUDA,2025,year,2025,,line_item,24,Transfer and subsidies - Operational,2200,Alfred Duma,KZN238,356358411
+Audited Actual,AUDA,2025,year,2025,,line_item,25,Interest Receivables,2300,Alfred Duma,KZN238,51990066
+Audited Actual,AUDA,2025,year,2025,,line_item,27,Operational Revenue,2500,Alfred Duma,KZN238,3138891
+Audited Actual,AUDA,2025,year,2025,,line_item,29,Other Gains,2700,Alfred Duma,KZN238,23349020
+Audited Actual,AUDA,2025,year,2025,,subtotal,31,Total Revenue (excluding capital transfers and contributions),2900,Alfred Duma,KZN238,1449111735
+Audited Actual,AUDA,2025,year,2025,,line_item,33,Employee related costs,3100,Alfred Duma,KZN238,433228085
+Audited Actual,AUDA,2025,year,2025,,line_item,34,Remuneration of councillors,3200,Alfred Duma,KZN238,30012600
+Audited Actual,AUDA,2025,year,2025,,line_item,35,Bulk purchases - electricity,3300,Alfred Duma,KZN238,458210807
+Audited Actual,AUDA,2025,year,2025,,line_item,36,Inventory consumed,3400,Alfred Duma,KZN238,37130100
+Audited Actual,AUDA,2025,year,2025,,line_item,37,Debt impairment,3500,Alfred Duma,KZN238,76818188
+Audited Actual,AUDA,2025,year,2025,,line_item,38,"Depreciation, Amortisation and Impairment",3600,Alfred Duma,KZN238,75521532
+Audited Actual,AUDA,2025,year,2025,,line_item,39,"Interest, Dividends and Rent on Land",3700,Alfred Duma,KZN238,19325037
+Audited Actual,AUDA,2025,year,2025,,line_item,40,Contracted services,3800,Alfred Duma,KZN238,90487261
+Audited Actual,AUDA,2025,year,2025,,line_item,41,Transfers and subsidies,3900,Alfred Duma,KZN238,4513176
+Audited Actual,AUDA,2025,year,2025,,line_item,42,Irrecoverable debts written off,4000,Alfred Duma,KZN238,100240153
+Audited Actual,AUDA,2025,year,2025,,line_item,43,Operational Cost and Other Cost,4100,Alfred Duma,KZN238,114629894
+Audited Actual,AUDA,2025,year,2025,,line_item,44,Disposal of Fixed and Intangible Assets,4200,Alfred Duma,KZN238,1552351
+Audited Actual,AUDA,2025,year,2025,,line_item,45,Other Losses,4300,Alfred Duma,KZN238,349983
+Audited Actual,AUDA,2025,year,2025,,subtotal,46,Total Expenditure,4400,Alfred Duma,KZN238,1442019167
+Audited Actual,AUDA,2025,year,2025,,subtotal,47,Surplus/(Deficit),4500,Alfred Duma,KZN238,7092568
+Audited Actual,AUDA,2025,year,2025,,line_item,48,Transfers and subsidies - capital (monetary allocations),4600,Alfred Duma,KZN238,111378563
+Audited Actual,AUDA,2025,year,2025,,line_item,49,Transfers and subsidies - capital (in-kind),4700,Alfred Duma,KZN238,243743
+Audited Actual,AUDA,2025,year,2025,,subtotal,50,Surplus/(Deficit) after capital transfers and contributions,4800,Alfred Duma,KZN238,118714874
+Audited Actual,AUDA,2025,year,2025,,subtotal,52,Surplus/(Deficit) after income tax,5000,Alfred Duma,KZN238,118714874
+Audited Actual,AUDA,2025,year,2025,,subtotal,55,Surplus/(Deficit) attributable to municipality,5300,Alfred Duma,KZN238,118714874
+Audited Actual,AUDA,2025,year,2025,,subtotal,58,Surplus/(Deficit) for the year,5600,Alfred Duma,KZN238,118714874
+Audited Actual,AUDA,2025,year,2025,,line_item,2,Service charges - Electricity,300,Newcastle,KZN252,928558316
+Audited Actual,AUDA,2025,year,2025,,line_item,3,Service charges - Water,400,Newcastle,KZN252,237440020
+Audited Actual,AUDA,2025,year,2025,,line_item,4,Service charges - Waste Water Management,500,Newcastle,KZN252,142811327
+Audited Actual,AUDA,2025,year,2025,,line_item,5,Service charges - Waste Management,600,Newcastle,KZN252,113250814
+Audited Actual,AUDA,2025,year,2025,,line_item,6,Sale of Goods and Rendering of Services,700,Newcastle,KZN252,7990653
+Audited Actual,AUDA,2025,year,2025,,line_item,9,Interest earned from Receivables,1000,Newcastle,KZN252,3249336
+Audited Actual,AUDA,2025,year,2025,,line_item,10,Interest earned from Current and Non Current Assets,1100,Newcastle,KZN252,7155292
+Audited Actual,AUDA,2025,year,2025,,line_item,13,Rental from Fixed Assets,1400,Newcastle,KZN252,13405912
+Audited Actual,AUDA,2025,year,2025,,line_item,18,Operational Revenue,1600,Newcastle,KZN252,1515617
+Audited Actual,AUDA,2025,year,2025,,line_item,20,Property rates,1800,Newcastle,KZN252,436896350
+Audited Actual,AUDA,2025,year,2025,,line_item,22,"Fines, penalties and forfeits",2000,Newcastle,KZN252,24862388
+Audited Actual,AUDA,2025,year,2025,,line_item,23,Licences or permits,2100,Newcastle,KZN252,66026
+Audited Actual,AUDA,2025,year,2025,,line_item,24,Transfer and subsidies - Operational,2200,Newcastle,KZN252,690240346
+Audited Actual,AUDA,2025,year,2025,,line_item,25,Interest Receivables,2300,Newcastle,KZN252,5338693
+Audited Actual,AUDA,2025,year,2025,,line_item,29,Other Gains,2700,Newcastle,KZN252,56591721
+Audited Actual,AUDA,2025,year,2025,,subtotal,31,Total Revenue (excluding capital transfers and contributions),2900,Newcastle,KZN252,2669372811
+Audited Actual,AUDA,2025,year,2025,,line_item,33,Employee related costs,3100,Newcastle,KZN252,746208943
+Audited Actual,AUDA,2025,year,2025,,line_item,34,Remuneration of councillors,3200,Newcastle,KZN252,30492159
+Audited Actual,AUDA,2025,year,2025,,line_item,35,Bulk purchases - electricity,3300,Newcastle,KZN252,700486276
+Audited Actual,AUDA,2025,year,2025,,line_item,36,Inventory consumed,3400,Newcastle,KZN252,146584589
+Audited Actual,AUDA,2025,year,2025,,line_item,37,Debt impairment,3500,Newcastle,KZN252,203324184
+Audited Actual,AUDA,2025,year,2025,,line_item,38,"Depreciation, Amortisation and Impairment",3600,Newcastle,KZN252,392869959
+Audited Actual,AUDA,2025,year,2025,,line_item,39,"Interest, Dividends and Rent on Land",3700,Newcastle,KZN252,133918712
+Audited Actual,AUDA,2025,year,2025,,line_item,40,Contracted services,3800,Newcastle,KZN252,440530714
+Audited Actual,AUDA,2025,year,2025,,line_item,42,Irrecoverable debts written off,4000,Newcastle,KZN252,94434701
+Audited Actual,AUDA,2025,year,2025,,line_item,43,Operational Cost and Other Cost,4100,Newcastle,KZN252,163592521
+Audited Actual,AUDA,2025,year,2025,,line_item,45,Other Losses,4300,Newcastle,KZN252,84116353
+Audited Actual,AUDA,2025,year,2025,,subtotal,46,Total Expenditure,4400,Newcastle,KZN252,3136559111
+Audited Actual,AUDA,2025,year,2025,,subtotal,47,Surplus/(Deficit),4500,Newcastle,KZN252,-467186300
+Audited Actual,AUDA,2025,year,2025,,line_item,48,Transfers and subsidies - capital (monetary allocations),4600,Newcastle,KZN252,123345437
+Audited Actual,AUDA,2025,year,2025,,subtotal,50,Surplus/(Deficit) after capital transfers and contributions,4800,Newcastle,KZN252,-343840863
+Audited Actual,AUDA,2025,year,2025,,subtotal,52,Surplus/(Deficit) after income tax,5000,Newcastle,KZN252,-343840863
+Audited Actual,AUDA,2025,year,2025,,subtotal,55,Surplus/(Deficit) attributable to municipality,5300,Newcastle,KZN252,-343840863
+Audited Actual,AUDA,2025,year,2025,,line_item,56,Share of Surplus/Deficit attributable to Associate,5400,Newcastle,KZN252,17670915
+Audited Actual,AUDA,2025,year,2025,,subtotal,58,Surplus/(Deficit) for the year,5600,Newcastle,KZN252,-326169948
+Audited Actual,AUDA,2025,year,2025,,line_item,2,Service charges - Electricity,300,uMhlathuze,KZN282,2260794703
+Audited Actual,AUDA,2025,year,2025,,line_item,3,Service charges - Water,400,uMhlathuze,KZN282,558458834
+Audited Actual,AUDA,2025,year,2025,,line_item,4,Service charges - Waste Water Management,500,uMhlathuze,KZN282,134860408
+Audited Actual,AUDA,2025,year,2025,,line_item,5,Service charges - Waste Management,600,uMhlathuze,KZN282,124716380
+Audited Actual,AUDA,2025,year,2025,,line_item,6,Sale of Goods and Rendering of Services,700,uMhlathuze,KZN282,15119418
+Audited Actual,AUDA,2025,year,2025,,line_item,7,Agency services,800,uMhlathuze,KZN282,10123677
+Audited Actual,AUDA,2025,year,2025,,line_item,9,Interest earned from Receivables,1000,uMhlathuze,KZN282,4556
+Audited Actual,AUDA,2025,year,2025,,line_item,10,Interest earned from Current and Non Current Assets,1100,uMhlathuze,KZN282,37987941
+Audited Actual,AUDA,2025,year,2025,,line_item,12,Rent on Land,1300,uMhlathuze,KZN282,2085788
+Audited Actual,AUDA,2025,year,2025,,line_item,13,Rental from Fixed Assets,1400,uMhlathuze,KZN282,12537169
+Audited Actual,AUDA,2025,year,2025,,line_item,16,Construction Contract Revenue,1570,uMhlathuze,KZN282,19937922
+Audited Actual,AUDA,2025,year,2025,,line_item,18,Operational Revenue,1600,uMhlathuze,KZN282,27193726
+Audited Actual,AUDA,2025,year,2025,,line_item,20,Property rates,1800,uMhlathuze,KZN282,754392391
+Audited Actual,AUDA,2025,year,2025,,line_item,21,Surcharges and Taxes,1900,uMhlathuze,KZN282,9433626
+Audited Actual,AUDA,2025,year,2025,,line_item,22,"Fines, penalties and forfeits",2000,uMhlathuze,KZN282,20095066
+Audited Actual,AUDA,2025,year,2025,,line_item,23,Licences or permits,2100,uMhlathuze,KZN282,3657984
+Audited Actual,AUDA,2025,year,2025,,line_item,24,Transfer and subsidies - Operational,2200,uMhlathuze,KZN282,581894150
+Audited Actual,AUDA,2025,year,2025,,line_item,25,Interest Receivables,2300,uMhlathuze,KZN282,1674065
+Audited Actual,AUDA,2025,year,2025,,line_item,28,Gains on Disposal of Fixed and Intangible Assets,2600,uMhlathuze,KZN282,12656615
+Audited Actual,AUDA,2025,year,2025,,line_item,29,Other Gains,2700,uMhlathuze,KZN282,572963617
+Audited Actual,AUDA,2025,year,2025,,subtotal,31,Total Revenue (excluding capital transfers and contributions),2900,uMhlathuze,KZN282,5160588036
+Audited Actual,AUDA,2025,year,2025,,line_item,33,Employee related costs,3100,uMhlathuze,KZN282,1140527443
+Audited Actual,AUDA,2025,year,2025,,line_item,34,Remuneration of councillors,3200,uMhlathuze,KZN282,34655077
+Audited Actual,AUDA,2025,year,2025,,line_item,35,Bulk purchases - electricity,3300,uMhlathuze,KZN282,1789107562
+Audited Actual,AUDA,2025,year,2025,,line_item,36,Inventory consumed,3400,uMhlathuze,KZN282,478046301
+Audited Actual,AUDA,2025,year,2025,,line_item,37,Debt impairment,3500,uMhlathuze,KZN282,17189300
+Audited Actual,AUDA,2025,year,2025,,line_item,38,"Depreciation, Amortisation and Impairment",3600,uMhlathuze,KZN282,331283901
+Audited Actual,AUDA,2025,year,2025,,line_item,39,"Interest, Dividends and Rent on Land",3700,uMhlathuze,KZN282,189650222
+Audited Actual,AUDA,2025,year,2025,,line_item,40,Contracted services,3800,uMhlathuze,KZN282,522207377
+Audited Actual,AUDA,2025,year,2025,,line_item,41,Transfers and subsidies,3900,uMhlathuze,KZN282,2579763
+Audited Actual,AUDA,2025,year,2025,,line_item,42,Irrecoverable debts written off,4000,uMhlathuze,KZN282,45644554
+Audited Actual,AUDA,2025,year,2025,,line_item,43,Operational Cost and Other Cost,4100,uMhlathuze,KZN282,354197873
+Audited Actual,AUDA,2025,year,2025,,line_item,44,Disposal of Fixed and Intangible Assets,4200,uMhlathuze,KZN282,78128253
+Audited Actual,AUDA,2025,year,2025,,line_item,45,Other Losses,4300,uMhlathuze,KZN282,502636859
+Audited Actual,AUDA,2025,year,2025,,subtotal,46,Total Expenditure,4400,uMhlathuze,KZN282,5485854485
+Audited Actual,AUDA,2025,year,2025,,subtotal,47,Surplus/(Deficit),4500,uMhlathuze,KZN282,-325266449
+Audited Actual,AUDA,2025,year,2025,,line_item,48,Transfers and subsidies - capital (monetary allocations),4600,uMhlathuze,KZN282,202509867
+Audited Actual,AUDA,2025,year,2025,,line_item,49,Transfers and subsidies - capital (in-kind),4700,uMhlathuze,KZN282,287117
+Audited Actual,AUDA,2025,year,2025,,subtotal,50,Surplus/(Deficit) after capital transfers and contributions,4800,uMhlathuze,KZN282,-122469465
+Audited Actual,AUDA,2025,year,2025,,subtotal,52,Surplus/(Deficit) after income tax,5000,uMhlathuze,KZN282,-122469465
+Audited Actual,AUDA,2025,year,2025,,subtotal,55,Surplus/(Deficit) attributable to municipality,5300,uMhlathuze,KZN282,-122469465
+Audited Actual,AUDA,2025,year,2025,,subtotal,58,Surplus/(Deficit) for the year,5600,uMhlathuze,KZN282,-122469465
+Audited Actual,AUDA,2025,year,2025,,line_item,2,Service charges - Electricity,300,KwaDukuza,KZN292,1364984518
+Audited Actual,AUDA,2025,year,2025,,line_item,5,Service charges - Waste Management,600,KwaDukuza,KZN292,109362567
+Audited Actual,AUDA,2025,year,2025,,line_item,6,Sale of Goods and Rendering of Services,700,KwaDukuza,KZN292,25672328
+Audited Actual,AUDA,2025,year,2025,,line_item,7,Agency services,800,KwaDukuza,KZN292,13931151
+Audited Actual,AUDA,2025,year,2025,,line_item,9,Interest earned from Receivables,1000,KwaDukuza,KZN292,10880708
+Audited Actual,AUDA,2025,year,2025,,line_item,10,Interest earned from Current and Non Current Assets,1100,KwaDukuza,KZN292,93721426
+Audited Actual,AUDA,2025,year,2025,,line_item,13,Rental from Fixed Assets,1400,KwaDukuza,KZN292,2640342
+Audited Actual,AUDA,2025,year,2025,,line_item,16,Construction Contract Revenue,1570,KwaDukuza,KZN292,3591881
+Audited Actual,AUDA,2025,year,2025,,line_item,17,Development Charges,1590,KwaDukuza,KZN292,29023437
+Audited Actual,AUDA,2025,year,2025,,line_item,18,Operational Revenue,1600,KwaDukuza,KZN292,22230193
+Audited Actual,AUDA,2025,year,2025,,line_item,20,Property rates,1800,KwaDukuza,KZN292,744332172
+Audited Actual,AUDA,2025,year,2025,,line_item,22,"Fines, penalties and forfeits",2000,KwaDukuza,KZN292,43450217
+Audited Actual,AUDA,2025,year,2025,,line_item,23,Licences or permits,2100,KwaDukuza,KZN292,1097223
+Audited Actual,AUDA,2025,year,2025,,line_item,24,Transfer and subsidies - Operational,2200,KwaDukuza,KZN292,300100820
+Audited Actual,AUDA,2025,year,2025,,line_item,25,Interest Receivables,2300,KwaDukuza,KZN292,6936542
+Audited Actual,AUDA,2025,year,2025,,line_item,28,Gains on Disposal of Fixed and Intangible Assets,2600,KwaDukuza,KZN292,138209
+Audited Actual,AUDA,2025,year,2025,,line_item,29,Other Gains,2700,KwaDukuza,KZN292,11752197
+Audited Actual,AUDA,2025,year,2025,,subtotal,31,Total Revenue (excluding capital transfers and contributions),2900,KwaDukuza,KZN292,2783845931
+Audited Actual,AUDA,2025,year,2025,,line_item,33,Employee related costs,3100,KwaDukuza,KZN292,593241804
+Audited Actual,AUDA,2025,year,2025,,line_item,34,Remuneration of councillors,3200,KwaDukuza,KZN292,30928833
+Audited Actual,AUDA,2025,year,2025,,line_item,35,Bulk purchases - electricity,3300,KwaDukuza,KZN292,1424946363
+Audited Actual,AUDA,2025,year,2025,,line_item,36,Inventory consumed,3400,KwaDukuza,KZN292,20597536
+Audited Actual,AUDA,2025,year,2025,,line_item,37,Debt impairment,3500,KwaDukuza,KZN292,6543542
+Audited Actual,AUDA,2025,year,2025,,line_item,38,"Depreciation, Amortisation and Impairment",3600,KwaDukuza,KZN292,135351435
+Audited Actual,AUDA,2025,year,2025,,line_item,39,"Interest, Dividends and Rent on Land",3700,KwaDukuza,KZN292,15595864
+Audited Actual,AUDA,2025,year,2025,,line_item,40,Contracted services,3800,KwaDukuza,KZN292,410133773
+Audited Actual,AUDA,2025,year,2025,,line_item,41,Transfers and subsidies,3900,KwaDukuza,KZN292,16338941
+Audited Actual,AUDA,2025,year,2025,,line_item,42,Irrecoverable debts written off,4000,KwaDukuza,KZN292,4895930
+Audited Actual,AUDA,2025,year,2025,,line_item,43,Operational Cost and Other Cost,4100,KwaDukuza,KZN292,149088457
+Audited Actual,AUDA,2025,year,2025,,line_item,44,Disposal of Fixed and Intangible Assets,4200,KwaDukuza,KZN292,17062823
+Audited Actual,AUDA,2025,year,2025,,line_item,45,Other Losses,4300,KwaDukuza,KZN292,16857688
+Audited Actual,AUDA,2025,year,2025,,subtotal,46,Total Expenditure,4400,KwaDukuza,KZN292,2841582989
+Audited Actual,AUDA,2025,year,2025,,subtotal,47,Surplus/(Deficit),4500,KwaDukuza,KZN292,-57737058
+Audited Actual,AUDA,2025,year,2025,,line_item,48,Transfers and subsidies - capital (monetary allocations),4600,KwaDukuza,KZN292,350673464
+Audited Actual,AUDA,2025,year,2025,,line_item,49,Transfers and subsidies - capital (in-kind),4700,KwaDukuza,KZN292,6839786
+Audited Actual,AUDA,2025,year,2025,,subtotal,50,Surplus/(Deficit) after capital transfers and contributions,4800,KwaDukuza,KZN292,299776192
+Audited Actual,AUDA,2025,year,2025,,subtotal,52,Surplus/(Deficit) after income tax,5000,KwaDukuza,KZN292,299776192
+Audited Actual,AUDA,2025,year,2025,,subtotal,55,Surplus/(Deficit) attributable to municipality,5300,KwaDukuza,KZN292,299776192
+Audited Actual,AUDA,2025,year,2025,,subtotal,58,Surplus/(Deficit) for the year,5600,KwaDukuza,KZN292,299776192

@@ -2,8 +2,9 @@
 
 A Power BI dashboard comparing what eight KwaZulu-Natal municipalities actually earned and spent with their original budgets.
 
-![Dashboard showing spending](screenshots/dashboard_expenditure.png)
-![Dashboard showing revenue](screenshots/dashboard_revenue.png)
+![Dashboard showing spending](Expenditure%20Dashboard.png)
+
+![Dashboard showing revenue](Revenue%20Dashboard.png)
 
 ## Business question
 Which municipalities earned less or spent more than they budgeted for in the 2024-25 financial year, and by how much?
